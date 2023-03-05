@@ -1,8 +1,9 @@
 # API 
 ## class JsonObject
 - [constructor(file or data)](JsonObject) 
-- [getInt(key)](JsonObject.getInt)
-- [getFloat(key)](JsonObject.getFloat)
-- [getString(key)](JsonObject.getString)
-- [getObject(key)](JsonObject.getObject)
-- [print()](JsonObject.print)
+- [GetInt(key)](JsonObject.getInt)
+- [GetFloat(key)](JsonObject.getFloat)
+- [GetString(key)](JsonObject.getString)
+- [GetObject(key)](JsonObject.getObject)
+- [Print()](JsonObject.print)
+- [IsEmpty()](JsonObject.IsEmpty)
