@@ -1,5 +1,5 @@
 # Call
 ```csharp
 JsonObject jo = new JsonObject("file.json");
-jo.print(); // print log of json object
+jo.Print(); // print log of json object
 ```
