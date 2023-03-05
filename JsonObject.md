@@ -9,5 +9,5 @@ or
 JsonObject jo = new JsonObject("{"x":0,"w":0.5}");
 ```
 ### error support:
-  - if file not exist or input is void string -> JsonObject.IsEmpty() true/false
+  - if file not exist or input is void string -> JsonObject.IsEmpty() true
   - bad json syntax         (can't read some part of file/data) -> partial object
