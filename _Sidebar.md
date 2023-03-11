@@ -6,5 +6,6 @@
 - [GetString(key)](JsonObject.getString)
 - [GetBool(key)](JsonObject.getBool)
 - [GetObject(key)](JsonObject.getObject)
+- [GetArray(key)](JsonObject.getArray)
 - [Print()](JsonObject.print)
 - [IsEmpty()](JsonObject.IsEmpty)
