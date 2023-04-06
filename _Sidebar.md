@@ -17,3 +17,4 @@
 - [Print()](JsonObject.print)
 - [IsEmpty()](JsonObject.IsEmpty)
 - [GetNbObject()](JsonObject.GetNbObject)
+- [WriteFile(file)](JsonObject.WriteFile)
