@@ -6,6 +6,7 @@
 - [GetString(key)](JsonObject.getString)
 - [GetBool(key)](JsonObject.getBool)
 - [GetObject(key)](JsonObject.getObject)
+- [GetObject(id)](JsonObject.getObject_id)
 - [GetArray(key)](JsonObject.getArray)
 - [SetInt(key,value)](JsonObject.SetInt)
 - [SetFloat(key,value)](JsonObject.SetFloat)
